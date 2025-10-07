@@ -1,0 +1,8 @@
+# Core runtime dependencies
+requests>=2.31.0
+
+# Analysis tooling (used by scripts under Analysis/)
+pandas>=2.2.0
+numpy>=1.26.0
+matplotlib>=3.8.0
+

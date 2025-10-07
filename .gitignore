@@ -1,0 +1,134 @@
+# -------------------------------------------------------------------
+# Python
+# -------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# -------------------------------------------------------------------
+# Packaging / Build Artifacts
+# -------------------------------------------------------------------
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# -------------------------------------------------------------------
+# Virtual Environments / Python Version Managers
+# -------------------------------------------------------------------
+.venv/
+venv/
+env/
+ENV/
+.conda/
+condaenv.*
+.python-version
+
+# -------------------------------------------------------------------
+# Testing / Coverage
+# -------------------------------------------------------------------
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+.pytest_cache/
+.hypothesis/
+
+# -------------------------------------------------------------------
+# Type Checkers / Linters / Formatters Caches
+# -------------------------------------------------------------------
+.mypy_cache/
+.pytype/
+.pyright/
+.ruff_cache/
+ruff_cache/
+.dmypy.json
+dmypy.json
+
+# -------------------------------------------------------------------
+# Editors / IDEs
+# -------------------------------------------------------------------
+.vscode/
+.idea/
+*.code-workspace
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.user
+*.userosscache
+
+# -------------------------------------------------------------------
+# OS Files
+# -------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# -------------------------------------------------------------------
+# Jupyter
+# -------------------------------------------------------------------
+.ipynb_checkpoints/
+
+# -------------------------------------------------------------------
+# Project: Generated logs, analysis outputs
+# -------------------------------------------------------------------
+logs/
+Analysis/Logs/
+
+# -------------------------------------------------------------------
+# Project: SITL / MAVLink artifacts and binaries
+# Keep parameter presets (*.parm) but ignore other heavy artifacts
+# -------------------------------------------------------------------
+SITLBinaries/**
+!SITLBinaries/*.parm
+
+# Common flight log and SITL runtime files (wherever they appear)
+*.BIN
+*.DAT
+*.LOG
+*.tlog
+*.tlog.raw
+eeprom.bin
+state.txt
+
+# -------------------------------------------------------------------
+# Backups / Temps
+# -------------------------------------------------------------------
+*.bak
+*.backup
+*.backup*
+*~
+~$*
+*.tmp
+*.temp
+
+# -------------------------------------------------------------------
+# Environment / Secrets
+# -------------------------------------------------------------------
+.env
+.env.*
+!.env.example
+
+
